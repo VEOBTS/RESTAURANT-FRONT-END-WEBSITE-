@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | TG Foods</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-sans bg-green-50 min-h-screen flex flex-col">
+
+<!-- Navbar -->
+<nav class="fixed w-full bg-green-800/90 text-white backdrop-blur-md shadow-lg z-10">
+  <div class="container mx-auto flex justify-between items-center py-4 px-6">
+    <a href="index.html" class="text-2xl font-bold text-yellow-200">TG Foods</a>
+    <ul class="flex space-x-6">
+      <li><a href="index.html" class="hover:text-yellow-200 transition">Home</a></li>
+      <li><a href="menu.html" class="hover:text-yellow-200 transition">Menu</a></li>
+      <li><a href="contact.html" class="hover:text-yellow-200 transition">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Contact Form -->
+<section class="flex-grow flex items-center justify-center pt-32">
+  <form class="bg-white p-10 rounded-xl shadow-xl w-full max-w-lg">
+    <h2 class="text-3xl font-bold mb-6 text-center text-green-700">Contact TG Foods</h2>
+    <label class="block mb-2 font-semibold">Name</label>
+    <input type="text" placeholder="Your Name" class="w-full mb-4 p-3 border rounded focus:outline-none focus:ring-2 focus:ring-green-300">
+    
+    <label class="block mb-2 font-semibold">Email</label>
+    <input type="email" placeholder="you@example.com" class="w-full mb-4 p-3 border rounded focus:outline-none focus:ring-2 focus:ring-green-300">
+    
+    <label class="block mb-2 font-semibold">Message</label>
+    <textarea placeholder="Your message..." class="w-full mb-4 p-3 border rounded focus:outline-none focus:ring-2 focus:ring-green-300"></textarea>
+    
+    <button type="submit" class="w-full py-3 bg-green-600 text-white rounded hover:bg-green-700 transition">Send Message</button>
+  </form>
+</section>
+
+<footer class="mt-10 text-center py-6 text-gray-600">
+  &copy; 2025 TG Foods. All rights reserved.
+</footer>
+
+</body>
+</html>
